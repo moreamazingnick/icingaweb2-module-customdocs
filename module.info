@@ -1,0 +1,4 @@
+Name: customdocs
+Version: 0.1.4
+Description: customdocs
+ This module provides the possibility to manage markdown and other files and use the in dashboards

@@ -1,0 +1,31 @@
+<div class="controls">
+    <?= /** @var \Icinga\Web\Widget\Tabs $tabs */
+    $tabs ?>
+</div>
+<?php /** @var \Icinga\Web\View $this */
+
+?>
+
+
+<div class="content">
+
+    <h2><?= $this->translate('File')." - ".$filename ?></h2>
+    <form id="IcingaFormsSaveFile" name="IcingaFormsSaveFileForm" class="icinga-form icinga-controls">
+
+            <input type="submit" name="btn_submit" id="IcingaFormsSaveFile-submit" value="Save" class="btn-primary ace-send-data" data-ace-target="editor" >
+    </form>
+
+    <?php
+
+    $data = htmlspecialchars(file_get_contents($filePath));
+
+    // Format the image SRC:  data:{mime};base64,{data};
+    //echo "<pre>$data</pre>";
+
+    ?>
+
+    <div class="ace-editor" id="editor" data-ace-file="<?php echo $filename?>"  data-ace-url-target="<?php echo $sendUrl?>" ><?php echo $data;?></div>
+
+
+
+</div>
